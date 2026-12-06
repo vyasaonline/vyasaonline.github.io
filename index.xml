@@ -6,5 +6,14 @@
     <description>Recent content in &#43;ಮುಖ-ಪುಟ on ವ್ಯಾಸ</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language><atom:link href="https://vyasaonline.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🥽🔦</title>
+      <link>https://vyasaonline.github.io/search/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://vyasaonline.github.io/search/</guid>
+      <description>   window.addEventListener(&#39;load&#39;, (event) = { new PagefindUI({ element: &#34;#search&#34;, showSubResults: true }); }); </description>
+    </item>
+    
   </channel>
 </rss>
